@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171020" />
+    <title>PixelForge Studio — Create, preview, publish</title>
+    <meta name="description" content="A cozy pixel-art studio for web playgrounds and project documentation." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="aurora aurora-one" aria-hidden="true"></div>
+    <div class="aurora aurora-two" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="PixelForge Studio home"><span class="brand-mark">✦</span> PIXELFORGE<span>STUDIO</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#tools">TOOLS</a>
+        <a href="#rituals">RITUALS</a>
+        <a href="#about">ABOUT</a>
+      </nav>
+      <button class="sound-toggle" type="button" aria-pressed="false">AMBIENCE: OFF</button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> YOUR CREATIVE DESKTOP, ONLINE</p>
+          <h1 id="hero-title">MAKE WEB<br /><em>MAGIC.</em></h1>
+          <p class="lede">A cozy home for ideas that deserve to become something real. Write, preview, polish, and send your work into the world.</p>
+          <div class="hero-actions">
+            <button class="pixel-button primary" data-open-studio="playground" type="button">ENTER THE STUDIO</button>
+            <button class="text-button" id="focusButton" type="button">START A FOCUS RITUAL</button>
+          </div>
+          <p class="shortcut"><kbd>⌘</kbd> <kbd>K</kbd> to find any tool</p>
+        </div>
+
+        <div class="desktop-scene" aria-label="Pixel art desktop with a cat on a glowing computer monitor">
+          <div class="window note-window floating" data-window="note">
+            <div class="window-title"><span>✦</span> Daily Reminder <button type="button" aria-label="Dismiss reminder">×</button></div>
+            <div class="window-body note-content">
+              <strong>You are doing magic.</strong><br />Keep going, maker.
+              <button class="mini-button" type="button">OK</button>
+            </div>
+          </div>
+          <div class="window now-window floating-delayed" data-window="now">
+            <div class="window-title"><span>◧</span> Now Casting <button type="button" aria-label="Minimize now casting">−</button></div>
+            <div class="window-body playlist">
+              <strong>Night Rituals</strong>
+              <span>PIXELFORGE FM · LOOP 01</span>
+              <div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+
+          <div class="moon" aria-hidden="true"></div>
+          <div class="spark spark-one" aria-hidden="true">✦</div>
+          <div class="spark spark-two" aria-hidden="true">✧</div>
+          <div class="spark spark-three" aria-hidden="true">✦</div>
+
+          <div class="cat" id="cat" aria-label="An attentive pixel cat that follows your cursor">
+            <div class="cat-tail"></div>
+            <div class="cat-body"></div>
+            <div class="cat-head">
+              <i class="ear left-ear"></i><i class="ear right-ear"></i>
+              <span class="cat-eye left"><b></b></span><span class="cat-eye right"><b></b></span>
+              <span class="cat-nose"></span>
+            </div>
+          </div>
+
+          <div class="monitor">
+            <div class="monitor-top"><span>PIXELFORGE SYSTEM</span><i></i><i></i><i></i></div>
+            <div class="screen" id="screenMessage">
+              <span>&gt; <b>focus</b></span>
+              <span>&gt; <b>plan</b></span>
+              <span>&gt; <b>make</b></span>
+              <span>&gt; <b>repeat</b></span>
+            </div>
+            <div class="monitor-base"></div>
+          </div>
+          <div class="desk"></div>
+          <div class="crystal crystal-one" aria-hidden="true"></div><div class="crystal crystal-two" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="features" id="tools" aria-labelledby="tool-title">
+        <div class="section-heading">
+          <p class="eyebrow">OPEN YOUR FAVORITE WINDOW</p>
+          <h2 id="tool-title">Everything you need to<br /><em>make your next thing.</em></h2>
+        </div>
+        <div class="tool-grid">
+          <article class="app-card app-card-wide" data-tool="playground">
+            <div class="app-card-head"><span class="app-icon">&lt;/&gt;</span><span>01 · WEB PLAYGROUND</span><button class="window-control" type="button" aria-label="Open Web Playground">↗</button></div>
+            <div class="app-card-body"><h3>Build it live.</h3><p>Write HTML, CSS, and JavaScript with an instant preview, console, responsive device view, and a beautiful workspace.</p><div class="code-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+          </article>
+          <article class="app-card" data-tool="readme">
+            <div class="app-card-head"><span class="app-icon">▤</span><span>02 · README STUDIO</span><button class="window-control" type="button" aria-label="Open README Studio">↗</button></div>
+            <div class="app-card-body"><h3>Tell the story.</h3><p>Shape polished Markdown docs with live GitHub-style preview, templates, tables, badges, and export.</p><div class="paper-preview" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          </article>
+          <article class="app-card" data-tool="templates">
+            <div class="app-card-head"><span class="app-icon">✦</span><span>03 · TEMPLATE LIBRARY</span><button class="window-control" type="button" aria-label="Open template library">↗</button></div>
+            <div class="app-card-body"><h3>Start glowing.</h3><p>Begin with a thoughtful portfolio, landing page, login, dashboard, or project README template.</p><div class="tiny-windows" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          </article>
+          <article class="app-card app-card-wide" data-tool="export">
+            <div class="app-card-head"><span class="app-icon">↓</span><span>04 · EXPORT CENTER</span><button class="window-control" type="button" aria-label="Open export center">↗</button></div>
+            <div class="app-card-body export-body"><div><h3>Take your work with you.</h3><p>Package projects as ZIP files or export documentation to Markdown, HTML, and PDF — no formatting spells required.</p></div><div class="export-stamps"><span>ZIP</span><span>MD</span><span>HTML</span><span>PDF</span></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="rituals" id="rituals" aria-labelledby="ritual-title">
+        <div class="ritual-card">
+          <div>
+            <p class="eyebrow">TONIGHT'S RITUAL</p>
+            <h2 id="ritual-title">Little progress<br />is still <em>magic.</em></h2>
+            <p>Set a small intention, let the room get quiet, and give your idea a place to grow.</p>
+          </div>
+          <div class="ritual-console" role="status" aria-live="polite">
+            <div class="console-top"><span>FOCUS CONSOLE</span><span id="clock">00:25:00</span></div>
+            <p id="ritualText">Ready when you are.</p>
+            <button class="pixel-button small" id="ritualButton" type="button">BEGIN 25 MINUTES</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <p>PIXELFORGE STUDIO IS A CREATIVE DEV DESKTOP.</p>
+        <p>DESIGNED FOR CURIOUS BUILDERS, SOFT LIGHT, AND BIG IDEAS.</p>
+      </section>
+    </main>
+
+    <section class="studio-app" id="studioApp" hidden aria-label="PixelForge Studio workspace">
+      <header class="studio-topbar">
+        <button class="brand studio-home" id="studioHome" type="button"><span class="brand-mark">✦</span> PIXELFORGE<span>STUDIO</span></button>
+        <div class="project-name"><span class="save-dot"></span><span id="projectTitle">UNTITLED SPELL</span><small id="saveState">SAVED LOCALLY</small></div>
+        <div class="studio-actions"><button class="studio-action" id="newProject" type="button">NEW</button><button class="studio-action" id="saveProject" type="button">SAVE</button><button class="studio-action" id="openProjects" type="button">PROJECTS</button><button class="studio-action" id="quickExport" type="button">EXPORT</button></div>
+      </header>
+      <div class="studio-shell">
+        <aside class="studio-sidebar" aria-label="Studio tools">
+          <button class="studio-nav active" data-mode="playground" type="button"><b>&lt;/&gt;</b><span>WEB<br />PLAYGROUND</span></button>
+          <button class="studio-nav" data-mode="readme" type="button"><b>▤</b><span>README<br />STUDIO</span></button>
+          <button class="studio-nav" data-mode="templates" type="button"><b>✦</b><span>TEMPLATE<br />LIBRARY</span></button>
+          <button class="studio-nav" data-mode="export" type="button"><b>↓</b><span>EXPORT<br />CENTER</span></button>
+          <div class="sidebar-foot">LOCAL<br />AUTOSAVE<br /><i></i></div>
+        </aside>
+        <main class="workspace">
+          <section class="workspace-panel active" data-panel="playground" aria-labelledby="playgroundTitle">
+            <div class="workspace-heading"><div><p>WEB PLAYGROUND</p><h2 id="playgroundTitle">Build it <em>live.</em></h2></div><div class="device-switch" aria-label="Preview size"><button class="active" data-device="desktop" type="button">DESKTOP</button><button data-device="tablet" type="button">TABLET</button><button data-device="mobile" type="button">MOBILE</button></div></div>
+            <div class="playground-grid">
+              <div class="editor-window"><div class="file-toolbar"><strong>PROJECT FILES</strong><span><button id="addFile" type="button">+ FILE</button><button id="renameFile" type="button">RENAME</button><button id="deleteFile" type="button">DELETE</button></span></div><div class="editor-tabs" id="fileTabs"></div><div class="editor-meta"><span id="fileLabel">HTML · index.html</span><span>⌘ + ENTER TO RUN</span></div><div id="monacoEditor" hidden aria-label="Advanced code editor"></div><textarea id="codeEditor" spellcheck="false" aria-label="Code editor"></textarea></div>
+              <div class="preview-window"><div class="preview-top"><span><i></i> LIVE PREVIEW</span><button id="runPreview" type="button">RUN SPELL</button></div><div class="preview-stage" id="previewStage"><iframe id="previewFrame" title="Live web preview" sandbox="allow-scripts"></iframe></div><div class="console" id="consoleOutput">CONSOLE · READY</div></div>
+            </div>
+          </section>
+          <section class="workspace-panel" data-panel="readme" aria-labelledby="readmeTitle">
+            <div class="workspace-heading"><div><p>README STUDIO</p><h2 id="readmeTitle">Tell the <em>story.</em></h2></div><div class="readme-actions"><button class="studio-action" id="insertToc" type="button">ADD TOC</button><button class="studio-action accent" id="downloadMarkdown" type="button">DOWNLOAD .MD</button></div></div>
+            <div class="markdown-toolbar" aria-label="Markdown formatting"><button data-wrap="**" type="button">BOLD</button><button data-wrap="*" type="button">ITALIC</button><button data-prefix="# " type="button">HEADING</button><button data-prefix="- " type="button">LIST</button><button data-prefix="```js\n" data-suffix="\n```" type="button">CODE</button></div>
+            <div class="markdown-grid"><div class="markdown-pane"><div class="pane-title">README.md</div><textarea id="markdownEditor" spellcheck="false" aria-label="Markdown editor"></textarea></div><article class="markdown-pane rendered" id="markdownPreview" aria-label="Rendered Markdown preview"></article></div>
+          </section>
+          <section class="workspace-panel" data-panel="templates" aria-labelledby="templateTitle">
+            <div class="workspace-heading"><div><p>TEMPLATE LIBRARY</p><h2 id="templateTitle">Begin with a <em>spark.</em></h2></div><p class="workspace-note">A starting point is still a beginning.</p></div>
+            <div class="template-grid">
+              <article class="template-card"><span class="template-icon">◈</span><h3>Neon Portfolio</h3><p>Personal site with an intro, project cards, and contact block.</p><button data-template="portfolio" type="button">USE FOR WEB</button></article>
+              <article class="template-card"><span class="template-icon">▱</span><h3>Launch Page</h3><p>A bold one-page home for a new product or tiny idea.</p><button data-template="landing" type="button">USE FOR WEB</button></article>
+              <article class="template-card"><span class="template-icon">▤</span><h3>Open Source README</h3><p>Clear features, install steps, examples, and contribution notes.</p><button data-template="readme" type="button">USE FOR README</button></article>
+              <article class="template-card"><span class="template-icon">▦</span><h3>Project Dashboard</h3><p>A clean status dashboard for projects, tasks, and progress.</p><button data-template="dashboard" type="button">USE FOR WEB</button></article>
+            </div>
+          </section>
+          <section class="workspace-panel" data-panel="export" aria-labelledby="exportTitle">
+            <div class="workspace-heading"><div><p>EXPORT CENTER</p><h2 id="exportTitle">Send it into the <em>world.</em></h2></div></div>
+            <div class="export-grid"><button class="export-card" data-export="html" type="button"><b>HTML</b><span>Standalone web page</span><small>DOWNLOAD</small></button><button class="export-card" data-export="markdown" type="button"><b>MD</b><span>README markdown file</span><small>DOWNLOAD</small></button><button class="export-card" data-export="project" type="button"><b>ZIP</b><span>Standard web-project folder</span><small>EXPORT .ZIP</small></button><label class="export-card import-card"><b>IMPORT</b><span>Open a standard web-project ZIP</span><small>CHOOSE A .ZIP</small><input id="importProject" type="file" accept=".zip,application/zip" hidden></label></div>
+            <div class="export-tip"><span>✦</span> Everything is saved in this browser. Your work stays here until you choose to download it.</div>
+          </section>
+        </main>
+      </div>
+    </section>
+
+    <footer><span>© 2026 PIXELFORGE STUDIO</span><span>BUILT WITH PATIENCE ✦</span></footer>
+    <div class="toast" id="toast" role="status" aria-live="polite">Window opened ✦</div>
+    <script src="app.js"></script>
+  </body>
+</html>
